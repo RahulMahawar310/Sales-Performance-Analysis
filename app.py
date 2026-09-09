@@ -122,7 +122,7 @@ st.pyplot(fig)
 
 st.subheader("💳 Payment Mode Split")
 pay_split = fdf.groupby("PaymentMode", as_index=False)["Revenue"].sum()
-fig, ax = plt.subplots(figsize=(6, 6))
+fig, ax = plt.subplots(figsize=(5, 5))
 ax.pie(pay_split["Revenue"], labels=pay_split["PaymentMode"], autopct="%1.1f%%", startangle=90)
 ax.axis("equal")
 st.pyplot(fig)
